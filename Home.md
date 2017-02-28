@@ -1,7 +1,9 @@
 # Introduction:
-    Welcome to the pyGCS wiki!
-    pyGCS is an open source project for multiple quadcopter ground control station mainly written in Python.
-    Currently, this project is still under construction.
+Welcome to the pyGCS wiki!
+
+pyGCS is an open source project for multiple quadcopter ground control station mainly written in Python.
+
+Currently, this project is still under construction.
 
 # Features already implemented:
     1. Upload missions
