@@ -9,6 +9,8 @@ Currently, this project is still under construction.
     2. Check multiple quadcopter status
     3. Load Google Static Maps
     4. Mouse click on map to create waypoints
+    5. iPhone Joystick App for single quadcopter control
+    6. iPad GCS App mainly for quadcopter position monitoring
 
 # Features to be implemented:
     1. Load missions from file
