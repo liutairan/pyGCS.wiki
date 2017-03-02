@@ -22,5 +22,5 @@ Currently, this project is still under construction and the focus point will be 
     2. More features
 
 # Sample:
-    Screenshot: 
-    ![alt text](https://github.com/liutairan/pyGCS/blob/dev/dev/Sample-Figures/Snip20170228_7.png "Sample image")
+Screenshot: 
+![alt text](https://github.com/liutairan/pyGCS/blob/dev/dev/Sample-Figures/Snip20170228_7.png "Sample image")
